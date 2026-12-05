@@ -11,8 +11,8 @@ const track = {
   title: 'Tailwind CSS',
   subtitle: 'Composer des interfaces sur mesure',
   icon: 'Wind',
-  color: '#38bdf8',
-  gradient: 'linear-gradient(135deg,#38bdf8,#818cf8)',
+  color: '#5ea7c2',
+  gradient: 'linear-gradient(135deg,#7bc4c4,#6a9ecf)',
   description:
     'Pense en utilitaires, construis des composants responsive et crée un design system cohérent avec Tailwind CSS.',
   level: 'Débutant → Expert',

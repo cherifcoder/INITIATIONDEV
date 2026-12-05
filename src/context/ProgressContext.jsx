@@ -24,7 +24,7 @@ export function ProgressProvider({ children }) {
 
   useEffect(() => {
     saveProfile(profile)
-    document.documentElement.dataset.theme = profile.theme || 'dark'
+    document.documentElement.dataset.theme = profile.theme || 'light'
   }, [profile])
 
   const notify = useCallback((message, xp = 0) => {

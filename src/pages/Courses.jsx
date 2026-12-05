@@ -29,7 +29,7 @@ export default function Courses() {
         <div className="overall-card">
           <p className="kicker">Progression globale</p>
           <strong>{overall.percent}%</strong>
-          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#5eead4,#818cf8)" />
+          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" />
           <span>{overall.done} / {overall.total} étapes</span>
         </div>
       </header>

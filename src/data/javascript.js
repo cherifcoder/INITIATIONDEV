@@ -14,8 +14,8 @@ const track = {
   title: 'JavaScript',
   subtitle: 'La logique et l’interactivité',
   icon: 'Braces',
-  color: '#facc15',
-  gradient: 'linear-gradient(135deg,#facc15,#f97316)',
+  color: '#d8a84a',
+  gradient: 'linear-gradient(135deg,#e8c46a,#dd8c52)',
   description:
     'Des variables aux APIs asynchrones : programme, manipule le DOM et construis des applications interactives.',
   level: 'Débutant → Expert',

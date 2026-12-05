@@ -11,8 +11,8 @@ const track = {
   title: 'Bootstrap',
   subtitle: 'Prototyper vite et bien',
   icon: 'LayoutTemplate',
-  color: '#a78bfa',
-  gradient: 'linear-gradient(135deg,#8b5cf6,#6366f1)',
+  color: '#9a84c4',
+  gradient: 'linear-gradient(135deg,#b39ddb,#7c8bc9)',
   description:
     'Utilise la grille, les composants et les utilitaires Bootstrap pour livrer des interfaces responsive en un temps record.',
   level: 'Débutant → Expert',

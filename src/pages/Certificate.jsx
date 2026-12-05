@@ -62,7 +62,7 @@ export default function Certificate() {
         <div className="overall-card">
           <p className="kicker">Déblocage</p>
           <strong>{overall.percent}%</strong>
-          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#5eead4,#818cf8)" />
+          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" />
           <span>{complete ? 'Toutes les étapes sont validées' : `Encore ${overall.total - overall.done} étapes`}</span>
         </div>
       </header>
@@ -111,7 +111,7 @@ export default function Certificate() {
                     <span><ItemIcon size={16} /> {item.label}</span>
                     <strong>{item.done} / {item.total}</strong>
                   </div>
-                  <ProgressBar value={percent} gradient={percent === 100 ? 'linear-gradient(90deg,#34d399,#5eead4)' : 'linear-gradient(90deg,#818cf8,#5eead4)'} size="sm" />
+                  <ProgressBar value={percent} gradient={percent === 100 ? 'linear-gradient(90deg,#81b29a,#a7c4a0)' : 'linear-gradient(90deg,#e07a5f,#f2cc8f)'} size="sm" />
                   <span className="mini-note">{percent}%</span>
                 </article>
               )

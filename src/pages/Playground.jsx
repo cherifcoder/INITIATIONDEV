@@ -57,12 +57,12 @@ p { color: #cbd5e1; line-height: 1.6; }
   border-radius: 12px;
   padding: 12px 18px;
   font-weight: 700;
-  background: #5eead4;
-  color: #042f2e;
+  background: #e07a5f;
+  color: #fffaf5;
   cursor: pointer;
 }
 .cta:hover { filter: brightness(1.06); }
-.output { font-family: "JetBrains Mono", monospace; color: #818cf8; }`,
+.output { font-family: "JetBrains Mono", monospace; color: #81b29a; }`,
       js: `const button = document.querySelector('#action');
 const output = document.querySelector('#output');
 let clicks = 0;
@@ -180,8 +180,8 @@ console.log('Tailwind prêt');`,
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #5eead4;
-  box-shadow: 0 0 30px #5eead4;
+  background: #e07a5f;
+  box-shadow: 0 0 30px #e07a5f;
 }
 .toggle {
   border: 1px solid rgba(148, 163, 184, 0.35);

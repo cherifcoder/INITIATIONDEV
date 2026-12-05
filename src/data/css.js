@@ -69,8 +69,8 @@ const track = {
   title: 'CSS',
   subtitle: 'Le design et la mise en page',
   icon: 'Palette',
-  color: '#5eead4',
-  gradient: 'linear-gradient(135deg,#2dd4bf,#3b82f6)',
+  color: '#4f9a81',
+  gradient: 'linear-gradient(135deg,#5f9e8a,#6b8fc9)',
   description:
     'Maîtrise la cascade, le box model, Flexbox, Grid, le responsive et les animations pour concevoir des interfaces mémorables.',
   level: 'Débutant → Expert',

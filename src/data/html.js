@@ -5,8 +5,8 @@ const track = {
   title: 'HTML',
   subtitle: 'La structure du web',
   icon: 'Code2',
-  color: '#fb923c',
-  gradient: 'linear-gradient(135deg,#fb923c,#f43f5e)',
+  color: '#dd7a4a',
+  gradient: 'linear-gradient(135deg,#e07a5f,#d89b4a)',
   description:
     'Apprends à structurer une page, à écrire des formulaires accessibles et à poser des bases solides pour le référencement.',
   level: 'Débutant → Expert',
@@ -74,7 +74,7 @@ const track = {
 </ul>
 <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN</a>`,
             `body { font-family: system-ui; }
-h2 { color: #ea580c; }
+h2 { color: #c45d3e; }
 li { margin: 4px 0; }`,
             '',
             'Rendu HTML',

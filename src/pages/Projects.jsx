@@ -74,7 +74,7 @@ export default function Projects() {
         <div className="overall-card">
           <p className="kicker">Portfolio</p>
           <strong>{percent}%</strong>
-          <ProgressBar value={percent} gradient="linear-gradient(90deg,#5eead4,#818cf8)" />
+          <ProgressBar value={percent} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" />
           <span>{doneCount} / {projects.length} projets validés</span>
         </div>
       </header>

@@ -125,7 +125,7 @@ export default function Progress() {
         <div className="overall-card">
           <p className="kicker">Plateforme complétée</p>
           <strong>{overall.percent}%</strong>
-          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#5eead4,#818cf8)" />
+          <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" />
           <span>{overall.done} / {overall.total} étapes</span>
         </div>
       </header>
@@ -264,7 +264,7 @@ export default function Progress() {
                 <span>Niveau {level.level} · {level.name}</span>
                 <strong>{progress.xp || 0} XP</strong>
               </div>
-              <ProgressBar value={level.progress} gradient="linear-gradient(90deg,#5eead4,#818cf8)" size="sm" />
+              <ProgressBar value={level.progress} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" size="sm" />
               <span className="mini-note">{level.next ? `${level.next.min - (progress.xp || 0)} XP avant ${level.next.name}` : 'Sommet atteint'}</span>
             </div>
             <a className="btn btn-primary block" href="#/certificat"><Award size={16} /> Mon certificat</a>

@@ -132,7 +132,7 @@ export default function Layout({ children, path }) {
               <span><GraduationCap size={15} /> Niveau {level.level}</span>
               <strong>{level.name}</strong>
             </div>
-            <ProgressBar value={level.progress} gradient="linear-gradient(90deg,#5eead4,#818cf8)" size="sm" />
+            <ProgressBar value={level.progress} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" size="sm" />
             <div className="side-level-meta">
               <span>{progress.xp || 0} XP</span>
               <span>{level.next ? `${level.next.min} XP` : 'Max'}</span>

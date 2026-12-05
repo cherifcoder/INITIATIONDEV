@@ -70,7 +70,7 @@ verser XP → compétence`}</pre>
             <h3>{resume.label}</h3>
             <p>{resume.track} · {resume.module}</p>
             <div className="continue-progress">
-              <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#5eead4,#818cf8)" size="sm" />
+              <ProgressBar value={overall.percent} gradient="linear-gradient(90deg,#e07a5f,#81b29a)" size="sm" />
               <span>{overall.percent}%</span>
             </div>
             <a className="btn btn-primary block" href={resume.href}>{started ? 'Continuer' : 'Démarrer'} <ArrowRight size={17} /></a>
